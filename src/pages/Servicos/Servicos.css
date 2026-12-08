@@ -1,0 +1,194 @@
+.servicos-page {
+  min-height: 100vh;
+  background: #f8f4f1;
+}
+
+.servicos-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 40px 80px;
+}
+
+/* CABEÇALHO */
+
+.servicos-header {
+  text-align: center;
+  padding: 55px 0 65px;
+}
+
+.servicos-label {
+  font-size: 10px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  color: #a48779;
+}
+
+.servicos-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  line-height: 1.1;
+  font-weight: 500;
+  margin: 18px 0 14px;
+  color: #30231f;
+}
+
+.servicos-header p {
+  max-width: 520px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #8c7870;
+}
+
+/* SERVIÇOS */
+
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.servico-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-height: 250px;
+  padding: 32px;
+
+  background: #ffffff;
+
+  border: 1px solid #eee4df;
+  border-radius: 14px;
+
+  box-shadow: 0 6px 22px rgba(70, 45, 35, 0.04);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.servico-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 14px 35px rgba(70, 45, 35, 0.09);
+}
+
+/* NOME */
+
+.servico-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 500;
+
+  margin: 0 0 14px;
+
+  color: #3b2d28;
+}
+
+.servico-info p {
+  max-width: 260px;
+
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.7;
+
+  color: #8c7870;
+}
+
+/* PARTE INFERIOR */
+
+.servico-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-top: 24px;
+  margin-top: 30px;
+
+  border-top: 1px solid #eee4df;
+}
+
+.servico-footer span {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 500;
+
+  color: #6d4d42;
+}
+
+.servico-footer button {
+  padding: 11px 19px;
+
+  border: 1px solid #8f6252;
+  border-radius: 6px;
+
+  background: transparent;
+  color: #8f6252;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.servico-footer button:hover {
+  background: #8f6252;
+  color: #ffffff;
+}
+
+/* RODAPÉ */
+
+.servicos-footer {
+  text-align: center;
+
+  padding: 30px;
+
+  font-size: 13px;
+
+  color: #9a8176;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 850px) {
+  .servicos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .servicos-content {
+    padding: 30px 20px 60px;
+  }
+
+  .servicos-header {
+    padding: 40px 0 45px;
+  }
+
+  .servicos-header h2 {
+    font-size: 40px;
+  }
+
+  .servicos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .servico-card {
+    min-height: 230px;
+  }
+}
+
+/* AVISOS (carregando / erro / vazio) */
+
+.servicos-aviso {
+  text-align: center;
+  padding: 40px 0;
+  font-size: 15px;
+  color: #8a7770;
+}

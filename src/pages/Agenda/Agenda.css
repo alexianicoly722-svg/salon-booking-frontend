@@ -1,0 +1,331 @@
+.agenda-page {
+  min-height: 100vh;
+  background: #f8f4f1;
+}
+
+/* CONTEÚDO */
+
+.agenda-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  box-sizing: border-box;
+}
+
+/* CABEÇALHO */
+
+.agenda-header {
+  text-align: center;
+  padding: 50px 0 60px;
+}
+
+.agenda-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #9a8176;
+}
+
+.agenda-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 500;
+  margin: 18px 0 14px;
+  color: #2f2420;
+}
+
+.agenda-header p {
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #8a7770;
+}
+
+/* CARD PRINCIPAL */
+
+.agenda-card {
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #eee4df;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.agenda-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: #9a8176;
+}
+
+.agenda-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 500;
+  margin: 10px 0 0;
+  color: #3b2d28;
+}
+
+/* LISTA DE AGENDAMENTOS */
+
+.agendamentos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.agendamento-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 22px 24px;
+  background: #fcfaf9;
+  border: 1px solid #eee4df;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.agendamento-item:hover {
+  border-color: #dccbc3;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+}
+
+/* DATA E HORÁRIO */
+
+.agendamento-data {
+  min-width: 105px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 15px;
+  border-right: 1px solid #e8ddd8;
+}
+
+.agendamento-data span {
+  font-size: 14px;
+  color: #8a7770;
+  margin-bottom: 5px;
+}
+
+.agendamento-data strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 500;
+  color: #3b2d28;
+}
+
+/* INFORMAÇÕES */
+
+.agendamento-info {
+  flex: 1;
+}
+
+.agendamento-info h4 {
+  margin: 0 0 7px;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 500;
+  color: #3b2d28;
+}
+
+.agendamento-info p {
+  margin: 0;
+  font-size: 13px;
+  color: #8a7770;
+}
+
+/* BOTÃO CANCELAR */
+
+.btn-cancelar {
+  padding: 10px 17px;
+  border: 1px solid #d8c2b8;
+  border-radius: 6px;
+  background: transparent;
+  color: #8f6252;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-cancelar:hover {
+  background: #8f6252;
+  border-color: #8f6252;
+  color: #ffffff;
+}
+
+/* ESTADO VAZIO */
+
+.agenda-empty {
+  text-align: center;
+  padding: 70px 20px 60px;
+}
+
+.agenda-empty-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #f8f1ed;
+  color: #8f6252;
+  font-size: 25px;
+}
+
+.agenda-empty h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0 0 10px;
+  color: #3b2d28;
+}
+
+.agenda-empty p {
+  margin: 0 auto;
+  max-width: 400px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #8a7770;
+}
+
+/* BOTÃO AGENDAR */
+
+.agenda-button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 6px;
+  background: #8f6252;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.agenda-button:hover {
+  background: #795143;
+}
+
+/* RODAPÉ */
+
+.agenda-footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 13px;
+  color: #9a8176;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 700px) {
+  .agenda-content {
+    padding: 30px 20px;
+  }
+
+  .agenda-header {
+    padding: 40px 0 45px;
+  }
+
+  .agenda-header h2 {
+    font-size: 40px;
+  }
+
+  .agenda-card {
+    padding: 25px;
+  }
+
+  .agenda-empty {
+    padding: 55px 10px 45px;
+  }
+
+  .agendamento-item {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .agendamento-data {
+    min-width: 80px;
+    border-right: none;
+    border-bottom: 1px solid #e8ddd8;
+    padding: 0 15px 12px 0;
+  }
+
+  .agendamento-info {
+    min-width: calc(100% - 120px);
+  }
+
+  .btn-cancelar {
+    width: 100%;
+  }
+}
+
+/* BOTÃO NO CABEÇALHO DO CARD */
+
+.agenda-button--inline {
+  margin-top: 0;
+}
+
+.agenda-aviso {
+  margin-top: 24px;
+}
+
+/* AGENDAMENTO CANCELADO / CONCLUÍDO */
+
+.agendamento-item--inativo {
+  opacity: 0.7;
+}
+
+.agendamento-status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.status-agendado {
+  background: #eef6ee;
+  color: #3d6b3d;
+}
+
+.status-cancelado {
+  background: #fbefec;
+  color: #9b3d2b;
+}
+
+.status-concluido {
+  background: #f1ecea;
+  color: #6f5b53;
+}
+
+.btn-cancelar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .agenda-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .agenda-button--inline {
+    width: 100%;
+  }
+}
